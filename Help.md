@@ -16,7 +16,20 @@ WinApp CLI is required for generating certificates and packaging menu apps.
    - `winappcli-x64.zip`: extract the archive and set **Settings → WinApp CLI path** to the extracted `winapp.exe` absolute path.
 
 
+## 3. Menu Package Id and Prefix
 
+This tools app use the package id prefix to query already installed application packages.    
+Use standard characters.   
+sample:
+```
+prefix    : CMCXX.
+package id: CMCXX.7z
+```
+## 4. Add To Start Menu
+
+If you check Add To Start Menu, the installed menu package will appear in the Start Menu. You can also open the installed menu package in Menu Editor. 
+If you don't check it, it cannot be opened. 
+Of course, if you don't mind, it's best not to disable it.
 
 
 
