@@ -3,7 +3,6 @@
 
 ## Table of Contents
 
-* [Prerequisites](#prerequisites)
 * [Step 1 · Install WinApp CLI](#step-1--install-winapp-cli)
 * [Step 2 · Configure App Settings](#step-2--configure-app-settings)
 * [Step 3 · Create a Signing Certificate](#step-3--create-a-signing-certificate)
@@ -11,15 +10,6 @@
 * [Step 5 · Manage and Install Menu Packages](#step-5--manage-and-install-menu-packages)
 * [Troubleshooting](#troubleshooting)
 
----
-
-## Prerequisites
-
-| Requirement | Details |
-|---|---|
-| Operating System | Windows 11 (Windows 11 Shell is required for context menu extensions) |
-| Account Privileges | **Administrator rights** are required when installing certificates |
-| Network Access | Required to download tools and template packages from GitHub |
 
 ---
 
